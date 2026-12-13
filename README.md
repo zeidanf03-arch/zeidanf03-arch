@@ -1,30 +1,21 @@
-# 👋 Fadi Zeidan (`@zeidanf03-arch`)
-### Sovereign AI Strategist | Human–AI Consciousness Architecture & Embedded Systems
+# Fadi Zeidan (`@zeidanf03-arch`)
 
-Based in **Amsterdam, Netherlands** — building structured linguistic guidance frameworks, interactive AI workflows, and low-level systems software with clarity, intentionality, and cognitive sovereignty.
+AI researcher & builder exploring **Sovereign AI**, **Human–AI Consciousness**, and human-centered systems—driven by continuous learning and the spirit of **Humanity's Echo**.
 
----
-
-## 🎯 Core Focus Areas
-* **Linguistic AI Frameworks:** Designing structured prompting and cognitive guidance systems (`FadiMind`) aimed at reducing creative burnout and elevating human–AI alignment.
-* **Interactive Data & NLP Tooling:** Developing Python and Streamlit applications for text analysis, structured data exploration (`CSV`, `Excel`, `JSON`), and explainable workflows.
-* **Systems & Embedded Engineering:** Writing modular, safety-oriented software in Rust (`no_std`) alongside open-source repositories such as `EchoStation` and `neuro_core`.
+- **ORCID:** `0009-0006-0225-7856`
+- **Focus Areas:** Linguistic guidance in AI, human-centered systems, Python & Streamlit applications, and `no_std` Rust engineering
 
 ---
 
-## 🔬 Featured Repositories
-* **[FadiMind](https://github.com/zeidanf03-arch/FadiMind)** — Framework for linguistic guidance in sovereign AI and the architecture of human-artificial consciousness.
-* **[EchoStation](https://github.com/zeidanf03-arch/EchoStation)** — Open-source project built and maintained under `@zeidanf03-arch`.
-* **[neuro_core](https://github.com/zeidanf03-arch/neuro_core)** — Modular `no_std` Rust kernel engineering focused on structured state and safety logic.
+## Core Projects
+
+- **FadiMind** — Linguistic guidance and structured frameworks for Sovereign AI and Human–AI Consciousness.
+- **EchoStation** — An open-source space centered on resonance, connection, and human expression.
+- **neuro_core** — A modular `no_std` Rust kernel exploring low-level safety, synchronization, and control logic.
 
 ---
 
-## 🛠️ Primary Stack
-`Python` · `Streamlit` · `Rust (no_std)` · `Pandas` · `Scikit-Learn` · `HTML / CSS` · `Git & GitHub Actions`
+## Learning & Approach
 
----
-
-## 🪪 Research & Contact
-* **ORCID:** [`0009-0006-0225-7856`](https://orcid.org/0009-0006-0225-7856)
-* **Location:** Amsterdam, Netherlands
-* **Email:** `fadizeidan16@gmail.com`
+- Learning steadily step by step, documenting real experiments and practical notes along the way.
+- Building technology that supports human awareness, clarity, and agency rather than replacing human voice.
