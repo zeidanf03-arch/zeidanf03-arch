@@ -9,9 +9,7 @@ AI researcher & builder exploring **Sovereign AI**, **Human–AI Consciousness**
 
 ## Core Projects
 
-- **FadiMind** — Linguistic guidance and structured frameworks for Sovereign AI and Human–AI Consciousness.
-- **EchoStation** — An open-source space centered on resonance, connection, and human expression.
-- **neuro_core** — A modular `no_std` Rust kernel exploring low-level safety, synchronization, and control logic.
+
 
 ---
 
